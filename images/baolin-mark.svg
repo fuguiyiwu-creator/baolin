@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Baolin">
+  <defs>
+    <linearGradient id="bl-fav" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#14655a"/>
+      <stop offset="100%" stop-color="#072520"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="url(#bl-fav)"/>
+  <g fill="none" stroke="#ffffff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M15 25 L32 16 L49 25 L49 40 L32 48 L15 40 Z"/>
+    <path d="M15 25 L32 34 L49 25"/>
+    <path d="M32 34 L32 48"/>
+  </g>
+  <circle cx="49" cy="25" r="3.6" fill="#e6a13c"/>
+</svg>
