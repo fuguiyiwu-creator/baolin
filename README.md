@@ -77,10 +77,12 @@ These values were not supplied and are currently generic — search and replace 
 
 | Placeholder | Where | Replace with |
 | --- | --- | --- |
-| `info@baolin.com.my` | every page (`mailto:` links, contact card, footer) | the real mailbox |
 | `Malaysia` | hero strip, footer contact | full registered office address |
 | Company registration / SSM number | not shown yet | add to the footer if required |
 | Telephone / WhatsApp | deliberately omitted | add a contact block if wanted |
+
+Contact is settled on `support@baolin.com.my` — the single `mailto:` target on every page, carrying a
+per-page subject line so enquiries arrive already sorted.
 
 Copy that describes capability (six supply families, delivery coverage, response times) is written as
 positioning text rather than as verified commitments — review it against what the business can actually
