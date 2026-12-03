@@ -24,22 +24,36 @@ static host.
 ├── js/
 │   └── script.js           # Navbar, mobile menu, smooth scroll, reveal-on-scroll, back-to-top
 ├── images/
-│   ├── baolin-logo.svg     # Wordmark used in the navbar and footer
-│   └── baolin-mark.svg     # Square mark used as the favicon
+│   ├── logo-horizontal-color.png   # Navbar logo (light backgrounds)
+│   ├── logo-horizontal-white.png   # Footer logo (dark backgrounds)
+│   ├── favicon.ico                 # 16–256 px favicon set
+│   ├── apple-touch-icon.png        # 180×180 touch icon
+│   └── og-image.png                # 1200×450 social share image
+├── BAOLIN_Brand_Kit/       # Source brand kit (reference, not used at runtime)
 └── vercel.json             # Static deployment config
 ```
 
-## Design
+Image derivatives in `images/` are downscaled from `BAOLIN_Brand_Kit` with high-quality
+bicubic resampling, so the site ships ~280 KB of imagery instead of the full-resolution kit.
+
+## Design system
+
+Extracted from the brand kit's blue/orange tri-loop identity:
 
 | Token | Value | Use |
 | --- | --- | --- |
-| `--primary` | `#0c3b32` | Deep jade — brand, headers, dark sections |
-| `--primary-dark` | `#072520` | Footer, deepest gradients |
-| `--accent` | `#e6a13c` | Amber — CTAs, eyebrows, icon accents |
-| `--ink` / `--muted` | `#17262c` / `#5c7078` | Body text |
-| `--bg` | `#f4f8f6` | Alternating section background |
+| `--navy` | `#00245b` | Primary brand, headings, dark sections |
+| `--navy-deep` | `#001634` | Hero and footer deep end |
+| `--sky` | `#009efe` | Secondary accent, highlights, hover states |
+| `--orange` | `#f97e08` | Calls to action, eyebrows, active markers |
+| `--ink` / `--muted` | `#0b1b33` / `#57687f` | Body and secondary text |
+| `--bg` | `#f5f8fd` | Alternating light sections |
+| `--grad-brand` | sky → orange | Brand stripe, card accents, footer rule |
 
-Icons come from Font Awesome 6.4.0 via CDN. No other third-party runtime assets are loaded.
+Signature details: a fixed 3 px sky-to-orange stripe above the navbar (an echo of the tri-loop
+mark), a gradient underline on the active nav item, and dark navy sections that carry the
+process and hero content. Icons come from Font Awesome 6.4.0 via CDN — the only third-party
+runtime asset.
 
 ## Local preview
 
@@ -67,11 +81,13 @@ These values were not supplied and are currently generic — search and replace 
 | `Malaysia` | hero strip, footer contact | full registered office address |
 | Company registration / SSM number | not shown yet | add to the footer if required |
 | Telephone / WhatsApp | deliberately omitted | add a contact block if wanted |
-| Logo SVGs | `images/` | swap in the real artwork (keep the file names, or update the two references) |
 
 Copy that describes capability (six supply families, delivery coverage, response times) is written as
 positioning text rather than as verified commitments — review it against what the business can actually
 service before publishing.
+
+The brand kit contains PNG rasters only (no SVG/AI vector master), per its own README. If a vector
+master becomes available, replace the files in `images/` — keep the file names and nothing else changes.
 
 ## Editing content
 
@@ -86,4 +102,4 @@ service before publishing.
 
 - Single `<h1>` per page, landmarks (`nav`, `header`, `section`, `footer`), labelled icon-only buttons.
 - Motion respects `prefers-reduced-motion`.
-- No fonts, images or scripts beyond the two SVG logos and the icon CDN — the pages are lightweight.
+- Logo images carry explicit `width`/`height` to avoid layout shift; imagery totals under 300 KB.
