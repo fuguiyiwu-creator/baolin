@@ -366,6 +366,28 @@ section[id] { scroll-margin-top: 96px; }
 
 .section-cta { text-align: center; margin-top: 2.6rem; }
 
+/* Compact band — used for secondary business lines kept off the main grid */
+.section-band {
+    padding: 2.4rem 0;
+    background: var(--bg);
+    border-top: 1px solid var(--line);
+    border-bottom: 1px solid var(--line);
+}
+
+.band-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 2rem;
+    flex-wrap: wrap;
+}
+
+.band-copy { max-width: 660px; }
+.band-copy .section-eyebrow { margin-bottom: 0.35rem; }
+.band-title { font-size: 1.22rem; color: var(--navy); margin-bottom: 0.4rem; letter-spacing: -0.2px; }
+.band-text { color: var(--muted); font-size: 0.94rem; line-height: 1.75; }
+.band-inner .btn { flex-shrink: 0; }
+
 /* ---------------- About ---------------- */
 .about-grid {
     display: grid;

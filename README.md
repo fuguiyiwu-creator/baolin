@@ -6,13 +6,18 @@ A static, single-language (English) corporate website for **BAOLIN SDN. BHD.**
 Plain HTML + CSS + one small vanilla-JS file. No build step, no framework, deployable to any
 static host.
 
-The site presents two business lines:
+**Positioning: goods trading first.** The site is built around trading and wholesale supply
+(six product families, `industrial.html` … `merchandise.html`) — that is the headline, the hero,
+the nav, the stats and the entire body copy.
 
-1. **Supply** — six sourcing/wholesale families (`industrial.html` … `merchandise.html`).
-2. **Construction project contracting** — `contracting.html`, covering building, fit-out,
-   renovation and industrial works, from a site brief or bill of quantities through to handover
-   and the defects period. Linked from the main nav (`Contracting`), the homepage section
-   `#contracting`, and the footer.
+Construction project contracting is a **secondary line** and is deliberately kept light:
+
+- one compact band on the homepage (`#contracting` in `index.html`), not a full section;
+- one short page (`contracting.html`) with a scope list and an email route;
+- no nav entry — reachable from the homepage band and the footer link only.
+
+If the balance ever needs to change, widen the band in `index.html` and add a `.nav-link` back;
+the styling for both is already in `css/style.css`.
 
 ---
 
@@ -20,8 +25,8 @@ The site presents two business lines:
 
 ```
 .
-├── index.html              # Homepage — positioning, six supply families, contracting, process, contact
-├── contracting.html        # Business line: Construction project contracting
+├── index.html              # Homepage — positioning, six supply families, process, contact
+├── contracting.html        # Secondary line: construction contracting (kept brief)
 ├── industrial.html         # Supply family: Industrial & MRO
 ├── construction.html       # Supply family: Building & Construction
 ├── electrical.html         # Supply family: Electrical & Lighting
@@ -93,10 +98,10 @@ These values were not supplied and are currently generic — search and replace 
 Contact is settled on `support@baolin.com.my` — the single `mailto:` target on every page, carrying a
 per-page subject line so enquiries arrive already sorted.
 
-Contracting copy describes capability in general terms (fit-out, renovation, industrial and civil
-works, project management). Add the licence, class and registration details the company actually
-holds — CIDB grade, PKK class, or equivalent — before publishing, and drop any scope the company
-does not contract in-house.
+Contracting copy is kept general on purpose (fit-out, renovation, light building work). If the
+company holds a CIDB grade, PKK class or equivalent, add it to `contracting.html`; if it does not
+contract a scope in-house, remove that line from the "What we take on" list rather than leave the
+claim standing.
 
 Copy that describes capability (six supply families, delivery coverage, response times) is written as
 positioning text rather than as verified commitments — review it against what the business can actually
