@@ -6,13 +6,22 @@ A static, single-language (English) corporate website for **BAOLIN SDN. BHD.**
 Plain HTML + CSS + one small vanilla-JS file. No build step, no framework, deployable to any
 static host.
 
+The site presents two business lines:
+
+1. **Supply** — six sourcing/wholesale families (`industrial.html` … `merchandise.html`).
+2. **Construction project contracting** — `contracting.html`, covering building, fit-out,
+   renovation and industrial works, from a site brief or bill of quantities through to handover
+   and the defects period. Linked from the main nav (`Contracting`), the homepage section
+   `#contracting`, and the footer.
+
 ---
 
 ## Structure
 
 ```
 .
-├── index.html              # Homepage — positioning, six supply families, process, contact
+├── index.html              # Homepage — positioning, six supply families, contracting, process, contact
+├── contracting.html        # Business line: Construction project contracting
 ├── industrial.html         # Supply family: Industrial & MRO
 ├── construction.html       # Supply family: Building & Construction
 ├── electrical.html         # Supply family: Electrical & Lighting
@@ -84,6 +93,11 @@ These values were not supplied and are currently generic — search and replace 
 Contact is settled on `support@baolin.com.my` — the single `mailto:` target on every page, carrying a
 per-page subject line so enquiries arrive already sorted.
 
+Contracting copy describes capability in general terms (fit-out, renovation, industrial and civil
+works, project management). Add the licence, class and registration details the company actually
+holds — CIDB grade, PKK class, or equivalent — before publishing, and drop any scope the company
+does not contract in-house.
+
 Copy that describes capability (six supply families, delivery coverage, response times) is written as
 positioning text rather than as verified commitments — review it against what the business can actually
 service before publishing.
@@ -98,6 +112,8 @@ master becomes available, replace the files in `images/` — keep the file names
   `<div class="cat-grid">` block.
 - **Adding a family** — copy any category page, rename it, then add one card (`<a class="cat-card">`) to
   the homepage grid and one link to the footer's *Supply Families* list.
+- **Contracting scope** — the "What we take on" list lives in `contracting.html`; add or remove an
+  `<li>` there. The homepage summary cards sit in `<section id="contracting">` in `index.html`.
 - **Colours** — change the custom properties at the top of `css/style.css`; the whole site follows.
 
 ## Accessibility & performance notes
