@@ -1,8 +1,8 @@
-# BAOLIN SDN. BHD. — Corporate Website
+# BAOLIN TRADING SDN BHD — Corporate Website
 
 **Multi-Category Sourcing & Wholesale Supply** — *One Window. Every Category.*
 
-A static, single-language (English) corporate website for **BAOLIN SDN. BHD.**
+A static, single-language (English) corporate website for **BAOLIN TRADING SDN BHD**
 Plain HTML + CSS + one small vanilla-JS file. No build step, no framework, deployable to any
 static host.
 

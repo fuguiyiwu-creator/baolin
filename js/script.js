@@ -1,5 +1,5 @@
 // =====================================================
-// BAOLIN SDN. BHD. - Site interactions
+// BAOLIN TRADING SDN BHD - Site interactions
 // =====================================================
 
 (function () {
